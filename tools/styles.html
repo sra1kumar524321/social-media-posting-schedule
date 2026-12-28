@@ -1,0 +1,59 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Anton;src:url(fonts/anton-latin-400-normal.woff2)}
+@font-face{font-family:Archivo;src:url(fonts/archivo-black-latin-400-normal.woff2)}
+@font-face{font-family:Brico;font-weight:600;src:url(fonts/bricolage-grotesque-latin-600-normal.woff2)}
+@font-face{font-family:Brico;font-weight:800;src:url(fonts/bricolage-grotesque-latin-800-normal.woff2)}
+@font-face{font-family:Space;font-weight:600;src:url(fonts/space-grotesk-latin-600-normal.woff2)}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:100vh;position:relative;overflow:hidden;display:flex;flex-direction:column;color:var(--ink);background:var(--bg)}
+main{display:contents}
+#ph{overflow:hidden}#ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block;transform-origin:50% 30%}
+.tag,h1,.tx,footer{position:relative;flex:none}.tag{align-self:flex-start}
+h1{font-weight:400;text-wrap:balance}h1 b{font-weight:inherit}
+.tx{display:grid}.tx p{grid-area:1/1}
+footer{display:flex;justify-content:space-between;align-items:baseline;gap:30px}.cr{text-align:right}
+
+/* poster: photo fills the frame, tall headline, key words on a solid block */
+.poster{--bg:#0b0b0c;--ink:#fff;padding:60px}
+.poster #ph{position:absolute;inset:0}.poster #shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.35) 0,rgba(11,11,12,0) 18%,rgba(11,11,12,0) 36%,rgba(11,11,12,.88) 66%,#0b0b0c 100%)}
+.poster .tag{margin-bottom:auto;font:600 34px/1 Space;padding:14px 22px;background:#0b0b0c;color:var(--hot)}
+.poster h1{font-family:Anton;text-transform:uppercase;line-height:1.22}
+.poster h1 b{background:var(--hot);color:#0b0b0c;padding:0 .14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.poster .tx{font:600 35px/1.36 Space;margin:44px 0 30px}.poster footer{font:600 32px/1.2 Space}.poster .cr{font-size:22px;color:#c9c9cf}
+.poster.v{padding:230px 60px 350px}.poster.v #ph{bottom:560px}.poster.v #shade{bottom:560px}.poster.v .tx{font-size:41px}
+
+/* frame: bright page, rounded photo, heavy dark type */
+.frame{--ink:#0d0f12;padding:44px 52px 48px}
+.frame #ph{flex:1 1 0;min-height:0;border-radius:44px}
+.frame .tag{font:400 32px/1 Archivo;background:var(--ink);color:var(--bg);padding:18px 28px;border-radius:44px;margin:-34px 0 24px 32px}
+.frame h1{font-family:Archivo;line-height:1;letter-spacing:-.035em}.frame h1 b{color:var(--hot)}
+.frame .tx{font:600 35px/1.36 Space;margin:24px 0 28px}.frame footer{font:600 32px/1.2 Space}.frame .cr{font-size:22px}
+.frame.v{padding:0 60px 350px}.frame.v #ph{margin:0 -60px;border-radius:0 0 64px 64px}.frame.v .tx{font-size:42px}
+
+/* number: one huge figure over the photo. Needs "stat" in post.json */
+.number{--bg:#0a0b10;--ink:#fff;padding:60px}
+.number #ph{position:absolute;inset:0}.number #shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,16,.35) 0,rgba(10,11,16,0) 16%,rgba(10,11,16,.1) 34%,rgba(10,11,16,.86) 66%,#0a0b10 100%)}
+.number .tag{margin-bottom:auto;font:600 34px/1 Space;padding:14px 22px;background:var(--hot);color:#0a0b10;border-radius:40px}
+.number .stat{position:relative;flex:none;font-family:Anton;line-height:1.12;color:var(--hot);letter-spacing:-.01em;white-space:nowrap;width:max-content;margin-left:-6px}
+.number h1{font-family:Brico;font-weight:800;line-height:1.04;letter-spacing:-.025em}
+.number .tx{font:600 35px/1.36 Space;margin:22px 0 28px}.number footer{font:600 32px/1.2 Space}.number .cr{font-size:22px;color:#c9c9cf}
+.number.v{padding:230px 60px 350px}.number.v #ph,.number.v #shade{bottom:560px}.number.v .tx{font-size:41px}
+.stat{display:none}.number .stat{display:block}
+
+/* split: strong colour panel above, photo below running to the edges */
+.split{--ink:#fff;padding:56px 60px 0}
+.split .tag{font:400 32px/1 Archivo;background:var(--hot);color:var(--bg);padding:14px 24px;border-radius:40px;margin-bottom:28px}
+.split h1{font-family:Archivo;line-height:1.02;letter-spacing:-.03em}.split h1 b{color:var(--hot)}
+.split .tx{font:600 35px/1.36 Space;margin:26px 0}.split footer{font:600 32px/1.2 Space;margin-bottom:34px}.split .cr{font-size:22px}
+.split #ph{order:9;flex:1 1 0;min-height:0;margin:0 -60px}
+.split.v{padding-top:230px}.split.v .tx{font-size:42px}
+
+/* panel: full photo with a rounded white card on top */
+.panel{--bg:#14161f;--ink:#14161f;padding:44px}
+.panel #ph{position:absolute;left:0;right:0;top:0;height:900px}.panel.v #ph{height:1180px}
+.panel main{display:flex;flex-direction:column;position:relative;margin-top:auto;background:#fff;border-radius:44px;padding:0 48px 40px}
+.panel .tag{font:800 34px/1 Brico;background:var(--hot);color:#fff;padding:17px 28px;border-radius:40px;margin:-34px 0 26px}
+.panel h1{font-family:Brico;font-weight:800;line-height:1.02;letter-spacing:-.03em}.panel h1 b{color:var(--hot)}
+.panel .tx{font:600 36px/1.36 Brico;margin:24px 0 28px;color:#343848}.panel footer{font:800 32px/1.2 Brico}.panel .cr{font-weight:600;font-size:22px;color:#5a5f70}
+.panel.v{padding-bottom:350px}.panel.v .tx{font-size:42px}
+</style><body><div id=ph><img></div><div id=shade></div><main><div class=tag></div><div class=stat></div><h1></h1><div class=tx><p id=a></p><p id=c></p></div><footer><div class=br>Arcbyte Chronicle</div><div class=cr></div></footer></main>

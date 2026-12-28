@@ -15,7 +15,7 @@ Each story goes out as a photo post on Facebook, Instagram and X together. Wedne
 ## Folders
 
 - `posts/<date>-<slot>/`: image, video, photo and captions for each post
-- `tools/`: `card.html` (design), `render.js` (makes the image and the video) and `music/` (licensed tracks)
+- `tools/`: `card.html` and `styles.html` (designs), `render.js` (makes the image and the video) and `music/` (licensed tracks)
 
 To make a post's image, with Node, Playwright and ffmpeg installed:
 
@@ -28,5 +28,5 @@ Add `--video` to make the video too. Text and photo come from `post.json` in tha
 ## Credits
 
 - Photo, 28 December night: Geekerwan, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), cropped and edited, via Wikimedia Commons
-- Fonts: Saira, SIL Open Font License 1.1 (`tools/fonts/LICENSE-OFL.txt`)
+- Fonts: Saira, Anton, Archivo Black, Bricolage Grotesque and Space Grotesk, SIL Open Font License 1.1 (licences in `tools/fonts/`)
 - Music: CC BY 4.0 tracks listed in `tools/music/CREDITS.md`

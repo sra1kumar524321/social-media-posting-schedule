@@ -20,6 +20,22 @@ The videos are extra. The evening photo post still goes out on those days. No ot
 - Free tools and the existing subscriptions only. Never buy credits, upgrades, music, photos or adverts. If something needs payment, use a free alternative.
 - Never repeat a story or post the same thing twice.
 
+## Caption style
+
+Write captions as normal, flowing text, the way a person would tell a friend the news. Two or three short paragraphs. The owner asked for this on 28 December 2026.
+
+- No section labels or question headings such as "What happened?", "What changes?", "Who backs it?", "Why it matters" or "Why you should care". This applies to images and videos too.
+- No bullet lists in ordinary news captions.
+- End with one natural question if it fits, then hashtags, sources and credits.
+
+Example:
+
+> The US is about to stop Nvidia from selling its most advanced AI chips to China. President Trump says he won't sign the bill, but he won't block it either, so it is due to become law on January 1.
+>
+> Nvidia's top Blackwell chips would be off limits, while older ones like the H200 could still be sold with a licence. The House passed it 331-0, and China has already promised "resolute countermeasures".
+>
+> Do you think this will slow China down, or push it to build its own chips faster?
+
 ## Steps
 
 1. Make `posts/<date>-<morning|afternoon|evening>/` with `photo.jpg` and `post.json` (copy the one in `posts/2026-12-28-night/`). Put orange headline words between stars. For a video with several slides, use `"slides": [...]`, each with tag, headline, photo, credit, text and optional text2 and seconds.

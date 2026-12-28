@@ -28,5 +28,6 @@ Add `--video` to make the video too. Text and photo come from `post.json` in tha
 ## Credits
 
 - Photo, 28 December night: Geekerwan, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), cropped and edited, via Wikimedia Commons
-- Fonts: Saira, Anton, Archivo Black, Bricolage Grotesque and Space Grotesk, SIL Open Font License 1.1 (licences in `tools/fonts/`)
+- Fonts: Saira, Mona Sans and Anybody, SIL Open Font License 1.1 (licences in `tools/fonts/`)
 - Music: CC BY 4.0 tracks listed in `tools/music/CREDITS.md`
+- Background removal: IS-Net model (Apache-2.0) through the rembg project (MIT), downloaded when first used

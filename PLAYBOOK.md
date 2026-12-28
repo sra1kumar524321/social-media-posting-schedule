@@ -39,22 +39,43 @@ Example:
 
 ## Look and creative prompt
 
-The owner asked on 28 December 2026 for a different, very modern, realistic and attractive look each time, not one repeated or generic format, with the original kept in the mix. `tools/render.js` picks a random style not used in the last three posts, in a random colour: classic (the original), poster, frame, split, panel or number. "number" is only used when `post.json` has a `stat`: add one only when a figure is the story and makes sense next to the headline, such as "$70".
+The owner wants very modern, realistic, eye-catching posts that differ each time, never generic (28 December 2026). `tools/render.js` picks a random look not used in the last three posts, in a random colour:
+
+| Style | Look |
+|---|---|
+| behind | Bright colour, giant words behind the cut-out person or product |
+| cinema | The photo's own background, dark and tinted, with giant white words |
+| crop | Black and white subject on strong colour, type running off the edges |
+| sticker | Cut-out with a white outline and tilted labels |
+| quiet | The photo fills the frame, with one big sentence |
+| classic | The original look |
+
+What the research says (checked December 2026):
+
+- Instagram weighs watch time, likes and sends per person reached. Sends matter most for reaching new people, so ask "who would someone send this to?"
+- Photos with faces got 38% more likes in a study of 1.1 million Instagram photos.
+- Multi-slide posts get the most engagement on Instagram, and Reels reach the most people.
+- On X, replies and time spent count. Photo and text posts do slightly better than video and much better than links.
+- Short text beats a paragraph on the image. One word or phrase should carry it.
 
 Use this prompt when planning each post:
 
-> You are the art director of Arcbyte Chronicle, a modern gaming, AI and tech news page. Make one post that stops a person mid-scroll and makes them want to follow.
-> 1. Find the single most surprising true fact in this story and build the headline on it: 5 to 9 words, plain English, a name people know, no clickbait. Highlight the 2 to 4 words that carry the surprise.
-> 2. Choose a real photo that shows the subject at once: a face, a product or a place, large and sharp, with one clear focus. Avoid logos on a wall, generic circuit boards, handshakes and stock office scenes.
-> 3. Add one or two short sentences with the key fact. Someone who reads only the image should understand the news in three seconds.
-> 4. Pick a style that differs from the last three posts and suits the photo. Check it at phone size: headline readable, face or product not covered, nothing cut off.
-> 5. Write the caption the way you would tell a friend, in flowing paragraphs. Make the first line work on its own. End with a question people will have an opinion on, then a short reason to follow, varied each time, such as "Follow for one big tech story every morning."
+> You are the art director of Arcbyte Chronicle, a modern gaming, AI and tech news page. Make one post that stops a person mid-scroll and that they would send to a friend.
+> 1. Photo first. Find a sharp, real, licensed photo with one clear subject: the face of the person in the story, or the product itself, large and with space around it. Never use server racks, circuit boards, logos on walls or office stock scenes. If there is no strong photo, pick another story.
+> 2. Boil the news down to one or two giant words that are true and make sense alone, such as "CHIP BAN" or "$70". Each line has up to 9 characters. The words must not read as a false label on the person shown.
+> 3. Write one sentence of 7 to 12 words that explains the giant words, with the key phrase between stars.
+> 4. Put no other text on the image. The details go in the caption.
+> 5. Look at the result at phone size. The face must be clear, the giant words readable even where the subject overlaps them, and the cut-out edges clean. If not, change the photo, words or `style` and render again.
 
-If the picture and style do not look good together, change the style in `post.json` and render again. Every week, compare results by style in Buffer and tell the owner which looks bring the most views and shares.
+If the owner has not liked a look, set another `style`. `post.json` fields: `tag`, `headline`, `big` (one or two short lines), `labels` (two or three short lines for the sticker look), `photo`, `credit`, `text` (second sentence for videos), plus `cardText` and `text2` for classic. The tool cuts out the subject itself, free, and falls back to the quiet look if that fails.
+
+Do not change a real person's face, body or expression, and do not place them in a real place or with people they were not with.
+
+Every week, compare results by style and tell the owner which looks bring the most views, shares and follows.
 
 ## Steps
 
-1. Make `posts/<date>-<morning|afternoon|evening>/` with `photo.jpg` and `post.json` (copy the one in `posts/2026-12-28-night/`). Put orange headline words between stars. For a video with several slides, use `"slides": [...]`, each with tag, headline, photo, credit, text and optional text2 and seconds.
+1. Make `posts/<date>-<morning|afternoon|evening>/` with `photo.jpg` and `post.json` (copy the one in `posts/2026-12-28-night/`). Put highlighted headline words between stars. For a video with several slides, use `"slides": [...]`, each with tag, headline, photo, credit, text and optional text2 and seconds.
 2. Run `node tools/render.js <folder>`, adding `--video` for the video days. It shrinks text to fit and stops with an error if anything would overlap. Look at the result.
 3. Files: `card.jpg` for photo posts, `reel.mp4` (silent) for Instagram with a song from Instagram's library, `reel-music.mp4` for Facebook and X. Credit the music with the line in `tools/music/CREDITS.md`.
 4. Upload to Buffer, show the preview, then schedule the posts in Buffer for the posting time, at least 1 hour after the preview. Buffer then sends them even if Claude is not running.
@@ -67,6 +88,7 @@ If the picture and style do not look good together, change the style in `post.js
 
 | Problem | Do this |
 |---|---|
+| Wikimedia limits searches | Use web search limited to commons.wikimedia.org, and check the licence on the file's own page |
 | Photo site refuses the download | Give Buffer the photo's web address, or choose another licensed photo |
 | No suitable photo for the story | Choose the next biggest story |
 | Text does not fit | Shorten it, or set another `style` in `post.json`, and run again. |

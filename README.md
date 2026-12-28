@@ -10,22 +10,23 @@ Posts, design files and posting times for Arcbyte Chronicle (Facebook, Instagram
 | Afternoon | 12:15 PM | 1:30 PM |
 | Evening | 6:15 PM | 7:30 PM |
 
-Each story goes out as a photo post on Facebook, Instagram and X together, not as a reel (owner's choice, 28 December). A backup check runs at 8:37 AM, 12:37 PM and 6:37 PM. The schedule itself runs in Claude, not from this repository.
+Each story goes out as a photo post on Facebook, Instagram and X together. Wednesday, Friday and Sunday evenings also get one short video. See [PLAYBOOK.md](PLAYBOOK.md) for the rules and steps. A backup check runs at 8:37 AM, 12:37 PM and 6:37 PM. The schedule itself runs in Claude, not from this repository.
 
 ## Folders
 
 - `posts/<date>-<slot>/`: image, video, photo and captions for each post
-- `tools/`: `card.html` (design) and `render.js` (makes the image and the video)
+- `tools/`: `card.html` (design), `render.js` (makes the image and the video) and `music/` (licensed tracks)
 
-To rebuild the 28 December night post, with Node, Playwright and ffmpeg installed:
+To make a post's image, with Node, Playwright and ffmpeg installed:
 
 ```bash
-node tools/render.js
+node tools/render.js posts/2026-12-28-night
 ```
 
-Add a folder path after the command to save somewhere else. For a new post, change the headline and photo in `tools/card.html` and the text in `tools/render.js`.
+Add `--video` to make the video too. Text and photo come from `post.json` in that folder.
 
 ## Credits
 
 - Photo, 28 December night: Geekerwan, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), cropped and edited, via Wikimedia Commons
 - Fonts: Saira, SIL Open Font License 1.1 (`tools/fonts/LICENSE-OFL.txt`)
+- Music: CC BY 4.0 tracks listed in `tools/music/CREDITS.md`

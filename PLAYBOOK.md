@@ -1,0 +1,42 @@
+# How each post is made
+
+## What goes out (India time)
+
+| When | What | Where |
+|---|---|---|
+| Every day, about 9:30 AM, 1:30 PM and 7:30 PM | One news story as a photo post | Facebook, Instagram, X |
+| Wednesday 7:30 PM, extra | Short video: AI explainer | Reel on Facebook and Instagram, video on X |
+| Friday 7:30 PM, extra | Short video: biggest story of the week | Same |
+| Sunday 7:30 PM, extra | Short video: Top 5 news of the week | Same |
+
+The videos are extra. The evening photo post still goes out on those days. No other reels.
+
+## Rules
+
+- Photos: real, related, CC0 or CC BY only (not BY-SA), with credit. No photos from news sites. No cartoon look.
+- Facts: read the full source article. Breaking claims need a second outlet or an official statement. No rumours as fact.
+- X captions: under 280 characters, no links.
+- Image alt text ends "with the headline: <headline>."
+- Free tools and the existing subscriptions only. Never buy credits, upgrades, music, photos or adverts. If something needs payment, use a free alternative.
+- Never repeat a story or post the same thing twice.
+
+## Steps
+
+1. Make `posts/<date>-<morning|afternoon|evening>/` with `photo.jpg` and `post.json` (copy the one in `posts/2026-12-28-night/`). Put orange headline words between stars. For a video with several slides, use `"slides": [...]`, each with tag, headline, photo, credit, text and optional text2 and seconds.
+2. Run `node tools/render.js <folder>`, adding `--video` for the video days. It shrinks text to fit and stops with an error if anything would overlap. Look at the result.
+3. Files: `card.jpg` for photo posts, `reel.mp4` (silent) for Instagram with a song from Instagram's library, `reel-music.mp4` for Facebook and X. Credit the music with the line in `tools/music/CREDITS.md`.
+4. Upload to Buffer, show the preview, then schedule the posts in Buffer for the posting time, at least 1 hour after the preview. Buffer then sends them even if Claude is not running.
+5. If the owner says stop or asks for a change, delete the waiting Buffer posts first.
+6. After the posting time, confirm all of them show as sent. Save captions and links in the folder.
+
+## If something goes wrong
+
+| Problem | Do this |
+|---|---|
+| Photo site refuses the download | Give Buffer the photo's web address, or choose another licensed photo |
+| No suitable photo for the story | Choose the next biggest story |
+| Text does not fit | Shorten it and run again |
+| Video fails | Send the photo post on time, fix the video after |
+| Song not available | Try another library song, or use `reel-music.mp4` |
+| One platform fails | Read the error, fix it and retry that platform only. Never resend one still sending |
+| Folder or tools missing | Clone this repository again |

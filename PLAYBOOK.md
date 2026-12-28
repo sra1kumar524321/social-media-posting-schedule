@@ -24,6 +24,7 @@ The videos are extra. The evening photo post still goes out on those days. No ot
 
 Write captions as normal, flowing text, the way a person would tell a friend the news. Two or three short paragraphs. The owner asked for this on 28 December 2026.
 
+- Keep all the details (what happened, what changes, who supports it, why it matters) but work them into the paragraphs.
 - No section labels or question headings such as "What happened?", "What changes?", "Who backs it?", "Why it matters" or "Why you should care". This applies to images and videos too.
 - No bullet lists in ordinary news captions.
 - End with one natural question if it fits, then hashtags, sources and credits.
@@ -42,6 +43,7 @@ Example:
 2. Run `node tools/render.js <folder>`, adding `--video` for the video days. It shrinks text to fit and stops with an error if anything would overlap. Look at the result.
 3. Files: `card.jpg` for photo posts, `reel.mp4` (silent) for Instagram with a song from Instagram's library, `reel-music.mp4` for Facebook and X. Credit the music with the line in `tools/music/CREDITS.md`.
 4. Upload to Buffer, show the preview, then schedule the posts in Buffer for the posting time, at least 1 hour after the preview. Buffer then sends them even if Claude is not running.
+   The owner reviews each post (asked on 28 December 2026: "Next time onwards I'll review. Just before posting, just let me know."). As well as the preview, send a push notification 15 minutes before posting with the full caption, the image and the exact time, and ask them to reply Publish, Stop or with a change.
 5. If the owner says stop or asks for a change, delete the waiting Buffer posts first.
    Keep `status.txt` in the post's folder up to date and push it each time: `preparing`, `waiting`, `changing`, `stopped` or `posted`. The safety run reads it, so it never posts something the owner stopped.
 6. After the posting time, confirm all of them show as sent. Save captions and links in the folder.

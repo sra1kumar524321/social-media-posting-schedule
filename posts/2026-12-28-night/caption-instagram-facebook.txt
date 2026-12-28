@@ -1,0 +1,16 @@
+The US is set to ban sales of Nvidia's top AI chips to China. 🇺🇸🇨🇳
+
+What happened? President Trump says he won't sign the Export Controls Modernization Act, but he won't veto it either. That means it is due to become law on January 1.
+
+What changes? The bill would bar sales of Nvidia's most advanced Blackwell chips to companies in China. Older chips like the H200 could still be licensed, with 15 days' notice to Congress.
+
+Who backs it? The House passed it 331-0 and the Senate approved it without objection. Trump has criticised the bill, and China has promised "resolute countermeasures".
+
+Why it matters: these chips train and run the world's biggest AI models, so this could shape the AI race between the US and China.
+
+Will this slow China's AI, or push it to build its own chips faster? 👇
+
+#Nvidia #AINews #AIChips #TechNews #China
+
+Sources: TechCrunch, CNBC, ABC News, Axios
+Photo: Geekerwan (极客湾), CC BY 3.0, cropped and edited, via Wikimedia Commons

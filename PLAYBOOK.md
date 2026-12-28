@@ -69,7 +69,7 @@ If the picture and style do not look good together, change the style in `post.js
 |---|---|
 | Photo site refuses the download | Give Buffer the photo's web address, or choose another licensed photo |
 | No suitable photo for the story | Choose the next biggest story |
-| Text does not fit | Shorten it, or set another `style` in `post.json`, and run again. `classic` always works |
+| Text does not fit | Shorten it, or set another `style` in `post.json`, and run again. |
 | Video fails | Send the photo post on time, fix the video after |
 | Song not available | Try another library song, or use `reel-music.mp4` |
 | One platform fails | Read the error, fix it and retry that platform only. Never resend one still sending |

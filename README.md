@@ -10,7 +10,7 @@ Posts, design files and posting times for Arcbyte Chronicle (Facebook, Instagram
 | Afternoon | 12:15 PM | 1:30 PM |
 | Evening | 6:15 PM | 7:30 PM |
 
-Each story goes out as a photo post on Facebook, Instagram and X together. Wednesday, Friday and Sunday evenings also get one short video. See [PLAYBOOK.md](PLAYBOOK.md) for the rules and steps. A backup check runs at 8:37 AM, 12:37 PM and 6:37 PM. The schedule itself runs in Claude, not from this repository.
+Each story goes out as a photo post on Facebook, Instagram and X together. Wednesday, Friday and Sunday evenings also get one short video. See [PLAYBOOK.md](PLAYBOOK.md) for the rules and steps. If the posting chat is ever lost, see [RECOVERY.md](RECOVERY.md). A backup check runs at 8:37 AM, 12:37 PM and 6:37 PM. The schedule itself runs in Claude, not from this repository.
 
 ## Folders
 

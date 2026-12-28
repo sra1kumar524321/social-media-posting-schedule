@@ -27,6 +27,7 @@ The videos are extra. The evening photo post still goes out on those days. No ot
 3. Files: `card.jpg` for photo posts, `reel.mp4` (silent) for Instagram with a song from Instagram's library, `reel-music.mp4` for Facebook and X. Credit the music with the line in `tools/music/CREDITS.md`.
 4. Upload to Buffer, show the preview, then schedule the posts in Buffer for the posting time, at least 1 hour after the preview. Buffer then sends them even if Claude is not running.
 5. If the owner says stop or asks for a change, delete the waiting Buffer posts first.
+   Keep `status.txt` in the post's folder up to date and push it each time: `preparing`, `waiting`, `changing`, `stopped` or `posted`. The safety run reads it, so it never posts something the owner stopped.
 6. After the posting time, confirm all of them show as sent. Save captions and links in the folder.
 
 ## If something goes wrong

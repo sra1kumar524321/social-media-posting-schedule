@@ -1,18 +1,1 @@
-{
- "tag": "TECH",
- "headline": "A Dutch court has stopped Meta selling its *camera glasses in the Netherlands*",
- "big": [
-  "Banned"
- ],
- "labels": [
-  "Meta’s glasses:",
-  "banned",
-  "in the Netherlands"
- ],
- "photo": "photo.jpg",
- "credit": "Photo: CCadio, CC BY 4.0 (edited)",
- "text": "Meta says it will appeal.",
- "style": "crop",
- "color": 1,
- "lift": 185
-}
+{"tag": "TECH", "headline": "A Dutch court has stopped Meta selling its *camera glasses in the Netherlands*", "big": ["Banned"], "labels": ["Meta’s glasses:", "banned", "in the Netherlands"], "photo": "photo.jpg", "credit": "Photo: CCadio, CC BY 4.0 (edited)", "text": "Meta says it will appeal.", "style": "sticker", "color": 0, "lift": 170}

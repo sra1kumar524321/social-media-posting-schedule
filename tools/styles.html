@@ -22,12 +22,11 @@ body>*{position:absolute}#photo{display:none;width:100%;height:100%;left:0;top:0
 /* crop: type running off the edges, black and white subject */
 .crop{background:var(--c)}.crop .w{color:var(--k2)}.crop #sub{filter:grayscale(1) contrast(1.25) brightness(1.05)}
 .crop .hl{right:auto;width:600px;bottom:calc(104px + var(--b));background:#fff;color:#0a0a0a;padding:26px 30px 30px;font-weight:700}
-.crop .nm,.crop .cr{text-shadow:0 0 5px #000,0 0 16px #000;opacity:1}
 /* sticker: cut-out sticker and torn labels */
 .sticker{background:var(--c)}.sticker #dots{display:block;background:radial-gradient(circle at center,var(--k2) 34%,transparent 37%) 0 0/26px 26px;-webkit-mask:linear-gradient(160deg,#000 5%,transparent 62%)}
 .sticker #sub{filter:drop-shadow(7px 0 0 #fff) drop-shadow(-7px 0 0 #fff) drop-shadow(0 -7px 0 #fff) drop-shadow(0 7px 0 #fff) drop-shadow(0 18px 30px rgba(0,0,0,.4))}
 .s{font-family:Any;font-weight:900;font-stretch:70%;line-height:.86;text-transform:uppercase;padding:.09em .17em .15em;letter-spacing:-.02em;white-space:nowrap;box-shadow:0 10px 24px rgba(0,0,0,.28)}
-.sticker .nm,.sticker .cr{background:#0a0a0a;padding:9px 14px;opacity:1;bottom:calc(40px + var(--b))}
+.sticker .nm,.sticker .cr,.crop .nm,.crop .cr{background:#0a0a0a;padding:9px 14px;opacity:1;bottom:calc(40px + var(--b))}
 /* quiet: the photo does the work */
 .quiet #photo{display:block;filter:contrast(1.12) saturate(1.1) brightness(.92)}
 .quiet #blur{display:block;top:auto;height:calc(760px + var(--b));backdrop-filter:blur(34px);-webkit-mask:linear-gradient(0deg,#000 45%,transparent)}

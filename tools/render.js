@@ -111,8 +111,8 @@ async function compose(p, H, s) {
       let x0 = n, x1 = 0, y0 = m, y1 = 0; for (let y = 0; y < m; y++) for (let x = 0; x < n; x++) if (d[(y * n + x) * 4 + 3] > 128) { x0 = Math.min(x0, x); x1 = Math.max(x1, x + 1); y0 = Math.min(y0, y); y1 = Math.max(y1, y + 1); }
       if (x1 - x0 < n * .1 || y1 - y0 < m * .1) return ['no clear subject in the photo: use the quiet style or another photo'];
       const bw = (x1 - x0) / n, bh = (y1 - y0) / m, r = im.naturalHeight / im.naturalWidth, stands = y1 > m * .97;
-      const head = style === 'sticker' ? (V ? 330 : 200) : V ? 640 : 455, floor = stands ? H : style === 'sticker' ? (V ? 1080 : 800) : V ? 1330 : 1010;
-      let W = Math.min((stands ? 1090 : 960) / bw, stands ? 9999 : (floor - head + (stands ? 0 : 220)) / (bh * r));
+      const head = style === 'sticker' ? (V ? 330 : 200) : V ? 640 : 455, floor = stands ? H : style === 'sticker' ? (V ? 1080 : 800) : V ? 1350 : 1030;
+      let W = Math.min((stands ? 1090 : 960) / bw, stands ? 9999 : (floor - head - (stands ? 0 : 15)) / (bh * r));
       if (stands) W = Math.max(W, (H - head) / (bh * r));
       const y = stands ? head - (y0 / m) * W * r : floor - (y1 / m) * W * r;
       const cx = style === 'crop' && stands ? 600 : 540;

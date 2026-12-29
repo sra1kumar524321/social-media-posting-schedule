@@ -67,7 +67,7 @@ Use this prompt when planning each post:
 > 4. Put no other text on the image. The details go in the caption.
 > 5. Look at the result at phone size. The face must be clear, the giant words readable even where the subject overlaps them, and the cut-out edges clean. If not, change the photo, words or `style` and render again.
 
-If the owner has not liked a look, set another `style`. `post.json` fields: `tag`, `headline`, `big` (one or two short lines), `labels` (two or three short lines for the sticker look), `photo`, `credit`, `text` (second sentence for videos), plus `cardText` and `text2` for classic. The tool cuts out the subject itself, free, and falls back to the quiet look if that fails.
+If the owner has not liked a look, set another `style`. `post.json` fields: `tag`, `headline`, `big` (one or two short lines), `labels` (two or three short lines for the sticker look), `photo`, `credit`, `lift` (moves a product up by that many pixels), `text` (second sentence for videos), plus `cardText` and `text2` for classic. The tool cuts out the subject itself, free, and falls back to the quiet look if that fails.
 
 Do not change a real person's face, body or expression, and do not place them in a real place or with people they were not with.
 

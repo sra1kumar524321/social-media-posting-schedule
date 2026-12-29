@@ -93,7 +93,7 @@ async function compose(p, H, s) {
     const top = V ? 190 : style === 'crop' ? -30 : 50, wordsH = style === 'crop' ? (V ? 1150 : 990) : V ? 720 : 690;
     if (['behind', 'cinema', 'crop'].includes(style)) {
       if (!big.length || big.length > 2 || big.some((x) => x.length > 9)) return ['"big" must be one or two lines of up to 9 letters'];
-      const gap = 30, h = big.length > 1 ? (wordsH - gap) / 2 : Math.min(wordsH, 480), x = style === 'crop' ? -44 : 36, w = 1080 - 2 * x;
+      const gap = 30, h = big.length > 1 ? (wordsH - gap) / 2 : Math.min(wordsH, style === 'crop' ? 620 : 480), x = style === 'crop' ? -44 : 36, w = 1080 - 2 * x;
       big.forEach((t, i) => {
         const e = el('w', t, q('#words')); t = t.toUpperCase();
         const c = document.createElement('canvas').getContext('2d'); c.font = '900 300px Any'; const m = c.measureText(t);
@@ -116,7 +116,7 @@ async function compose(p, H, s) {
       if (stands) W = Math.max(W, (H - head) / (bh * r));
       const y = stands ? head - (y0 / m) * W * r : floor - (y1 / m) * W * r;
       const cx = style === 'crop' && stands ? 600 : 540;
-      im.style.width = W + 'px'; im.style.left = cx - (x0 + x1) / 2 / n * W + 'px'; im.style.top = y + 'px';
+      im.style.width = W + 'px'; im.style.left = cx - (x0 + x1) / 2 / n * W + 'px'; im.style.top = y - (stands ? 0 : s.lift || 0) + 'px';
       face = head;
     } else q('#sub').remove();
     if (style === 'sticker') {

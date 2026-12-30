@@ -1,0 +1,18 @@
+{
+ "note": "at: scene second when the line starts. until: scene second by which it must be finished. hold: part of the scene that is slowed down if the line needs longer.",
+ "end": 32,
+ "lines": [
+  {"at": 0.45, "until": 2.1, "text": "This isn't Mom."},
+  {"at": 2.4, "until": 3.47, "hold": [3.2, 3.45], "text": "It's AI, copying her voice."},
+  {"at": 3.5, "until": 4.05, "hold": [3.62, 4.0], "text": "I'm in trouble! I need money now!", "say": "I'm in trouble. I need money, now!", "speed": 0.97, "voice": "af_bella", "phone": true},
+  {"at": 6.7, "until": 9.0, "hold": [8.6, 8.95], "text": "Three seconds of someone's voice can be enough to copy it."},
+  {"at": 9.4, "until": 10.95, "hold": [10.2, 10.9], "text": "AI learns how they sound, and makes a copy."},
+  {"at": 11.45, "until": 13.55, "hold": [12.7, 13.5], "text": "That's an eighty-five percent voice match, in a McAfee test.", "say": "That's an eighty-five percent voice match, in a mackuh-fee test."},
+  {"at": 15.75, "until": 18.8, "hold": [17.2, 18.7], "text": "Forty-seven percent of Indian adults surveyed had faced an AI voice scam, or knew someone who had."},
+  {"at": 19.7, "until": 21.7, "text": "So, hang up."},
+  {"at": 22.1, "until": 24.3, "hold": [23.7, 24.2], "text": "Call back on the number you saved."},
+  {"at": 24.8, "until": 27.45, "hold": [26.95, 27.4], "text": "Then ask for your family code word."},
+  {"at": 28.1, "until": 29.4, "hold": [28.95, 29.2], "text": "Pick yours tonight."},
+  {"at": 29.45, "until": 31.8, "text": "And send this to your family."}
+ ]
+}

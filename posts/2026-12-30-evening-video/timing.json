@@ -1,0 +1,102 @@
+{
+ "slow": [
+  [
+   3.2,
+   3.45,
+   0.20248
+  ],
+  [
+   3.62,
+   4.0,
+   0.19501
+  ],
+  [
+   8.6,
+   8.95,
+   0.28332
+  ],
+  [
+   10.2,
+   10.9,
+   0.35485
+  ],
+  [
+   12.7,
+   13.5,
+   0.34924
+  ],
+  [
+   17.2,
+   18.7,
+   0.31159
+  ],
+  [
+   28.95,
+   29.2,
+   0.72816
+  ]
+ ],
+ "end": 32,
+ "lines": [
+  [
+   0.45,
+   1.47,
+   "This isn't Mom."
+  ],
+  [
+   2.4,
+   4.23,
+   "It's AI, copying her voice."
+  ],
+  [
+   4.48,
+   6.53,
+   "I'm in trouble! I need money now!"
+  ],
+  [
+   9.25,
+   12.22,
+   "Three seconds of someone's voice can be enough to copy it."
+  ],
+  [
+   12.84,
+   15.44,
+   "AI learns how they sound, and makes a copy."
+  ],
+  [
+   16.16,
+   19.53,
+   "That's an eighty-five percent voice match, in a McAfee test."
+  ],
+  [
+   21.95,
+   28.1,
+   "Forty-seven percent of Indian adults surveyed had faced an AI voice scam, or knew someone who had."
+  ],
+  [
+   29.22,
+   30.2,
+   "So, hang up."
+  ],
+  [
+   31.62,
+   33.34,
+   "Call back on the number you saved."
+  ],
+  [
+   34.32,
+   36.3,
+   "Then ask for your family code word."
+  ],
+  [
+   37.62,
+   38.79,
+   "Pick yours tonight."
+  ],
+  [
+   39.06,
+   40.55,
+   "And send this to your family."
+  ]
+ ]
+}

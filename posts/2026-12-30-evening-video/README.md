@@ -1,6 +1,6 @@
 # Evening video, 30 December 2026: AI voice scam calls
 
-Final version: reel-voice.mp4 (voice-over and music), stored in Buffer as video asset `6b348b93b7bc0dfc31041db0`.
+Final version: reel-voice.mp4 (voice-over with calm, low background music), stored in Buffer as video asset `6b348f0e2a84d7a2711e508a`.
 
 Owner, 30 December: "If you don't get an approval from me, just post it. On the time. But make sure to add the voice over."
 

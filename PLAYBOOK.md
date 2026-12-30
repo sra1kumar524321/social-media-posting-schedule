@@ -23,6 +23,7 @@ Every video is a motion graphics piece built from the story itself: "motion grap
 - Text must be readable with the sound off. Captions stay normal sentences without section labels.
 - How to make one: copy `posts/2026-12-30-evening-video/scene.html` into the new folder and write new scenes in it (real 3D objects, light and shadow with three.js). Test with `node tools/motion.js <folder> --frames 0,2,4`, look at them with `tools/sheet.py`, then run `node tools/motion.js <folder> --fps 60` for `reel.mp4` and `cover.jpg` (about 4 minutes). Videos are not saved in this repository, so run it again if the file is missing.
 - Every video has a voice-over that says what is on the screen at that moment (owner's request, 30 December). Write the lines in `voice.json`, run `tools/voice.sh <folder>` before `motion.js` (it slows scenes to fit the voice), then `tools/mix.sh <folder>` for `reel-voice.mp4`. Use that file on all three platforms, with the music credit, and say in the caption that the voice is AI-generated. Never copy a real person's voice.
+- Background music under the voice is smooth, calm and low, so it never disturbs the voice (owner's request, 30 December). `tools/mix.sh` does this by default.
 - Free tools only. Check frames from every scene and every change between scenes, then show the owner the video before it posts.
 
 ## Rules

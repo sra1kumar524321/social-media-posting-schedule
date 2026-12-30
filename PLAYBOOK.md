@@ -11,6 +11,16 @@
 
 The videos are extra. The evening photo post still goes out on those days. No other reels.
 
+### Video look (owner's request, 30 December 2026)
+
+Every video is a motion graphics piece built from the story itself: "motion graphics animation, realistic, smooth, modern, premium". Not a cartoon, and not a still card with moving text.
+
+- Write the story as 4-6 short scenes first. Each scene shows its own fact moving: numbers count up, charts and maps draw themselves, real cut-out photos move with depth, diagrams show how a thing works.
+- Scenes flow into each other with smooth, eased movement. Use realistic light, shadow and depth.
+- Only show facts from the checked sources. Never draw a made-up number, chart or screen.
+- Text must be readable with the sound off. Captions stay normal sentences without section labels.
+- Free tools only. Check frames from every scene and every change between scenes, then show the owner the video before it posts.
+
 ## Rules
 
 - Photos: real, related, CC0 or CC BY only (not BY-SA), with credit. No photos from news sites. No cartoon look.

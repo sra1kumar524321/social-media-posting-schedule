@@ -16,6 +16,8 @@ The videos are extra. The evening photo post still goes out on those days. No ot
 Every video is a motion graphics piece built from the story itself: "motion graphics animation, realistic, smooth, modern, premium". Not a cartoon, and not a still card with moving text.
 
 - Write the story as 4-6 short scenes first. Each scene shows its own fact moving: numbers count up, charts and maps draw themselves, real cut-out photos move with depth, diagrams show how a thing works.
+- The video must explain the content clearly, so someone new to the topic understands it by the end.
+- Make people want to tap: the first 2 seconds show the most surprising true fact with strong movement, and the cover image is designed on its own to stand out. No false or exaggerated claims.
 - Scenes flow into each other with smooth, eased movement. Use realistic light, shadow and depth.
 - Only show facts from the checked sources. Never draw a made-up number, chart or screen.
 - Text must be readable with the sound off. Captions stay normal sentences without section labels.

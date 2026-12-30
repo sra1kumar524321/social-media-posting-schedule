@@ -1,0 +1,14 @@
+While most people were celebrating Christmas, someone was inside Google's systems. 🔓
+
+Google says a hacker used an employee's login details to get into a cloud testing environment on December 24 and 25, then copied code from two of its AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Its security team blocked the attack, and the company is now working with law enforcement.
+
+If you use Gemini, Google says it found no sign that customer or user data was accessed, or that the models were tampered with. It hasn't said how much code was taken, and that matters because the code behind top AI models is among the most valuable things a tech company owns.
+
+Does this change how much you trust AI companies with your data? 👇
+
+Send this to someone who uses Gemini every day.
+
+#Google #Gemini #AI #CyberSecurity #TechNews
+
+Sources: Google, CNBC, CBS News, NBC News
+Photo: Anthony Quintano, CC BY 2.0, cropped and darkened, via Wikimedia Commons

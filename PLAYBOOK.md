@@ -21,6 +21,7 @@ Every video is a motion graphics piece built from the story itself: "motion grap
 - Scenes flow into each other with smooth, eased movement. Use realistic light, shadow and depth.
 - Only show facts from the checked sources. Never draw a made-up number, chart or screen.
 - Text must be readable with the sound off. Captions stay normal sentences without section labels.
+- How to make one: copy `posts/2026-12-30-evening-video/scene.html` into the new folder and write new scenes in it (real 3D objects, light and shadow with three.js). Test with `node tools/motion.js <folder> --frames 0,2,4`, look at them with `tools/sheet.py`, then run `node tools/motion.js <folder> --fps 60` for `reel.mp4` and `cover.jpg` (about 4 minutes). Videos are not saved in this repository, so run it again if the file is missing.
 - Free tools only. Check frames from every scene and every change between scenes, then show the owner the video before it posts.
 
 ## Rules

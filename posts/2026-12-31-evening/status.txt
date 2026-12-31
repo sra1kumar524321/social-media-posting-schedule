@@ -1,1 +1,1 @@
-stopped - posts already waiting in Buffer, do nothing
+stopped - video posts already waiting in Buffer for 19:30, do nothing

@@ -1,1 +1,1 @@
-preview sent to the owner - photo posts stay queued in Buffer as the backup
+stopped - video posts already waiting in Buffer for 19:30, do nothing

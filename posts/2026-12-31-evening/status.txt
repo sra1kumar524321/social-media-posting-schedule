@@ -1,1 +1,1 @@
-preparing
+stopped - posts already waiting in Buffer, do nothing

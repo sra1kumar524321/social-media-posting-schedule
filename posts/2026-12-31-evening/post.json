@@ -1,15 +1,16 @@
 {
  "tag": "GAMING",
- "headline": "China’s new gaming card has *3 times* the memory of Nvidia’s RTX 5090",
+ "headline": "China’s new gaming card has *3 times the memory* of the RTX 5090",
  "big": [
-  "NVIDIA"
+  "Nvidia’s",
+  "new rival"
  ],
  "labels": [
   "China’s new card",
   "3x the memory"
  ],
  "photo": "photo.jpg",
- "credit": "Pictured: Nvidia RTX 5090. Photo: PantheraLeo1359531, CC BY 4.0",
+ "credit": "Moore Threads MTT S180. Image: Moore Threads, via Wccftech",
  "text": "No price yet.",
  "style": "full photo (design.html, tools/fullphoto.js)",
  "color": 2

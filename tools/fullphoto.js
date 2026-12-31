@@ -1,0 +1,2 @@
+const{chromium}=require('playwright');(async()=>{const S=process.argv[2];const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1350},deviceScaleFactor:1.5});await p.goto('file://'+S+'/i.html');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(300);
+await p.evaluate(()=>{const d=document.getElementById('a');const sx=980/d.offsetWidth,sy=+d.dataset.h/210;d.style.transform=`translateY(${d.dataset.t||60}px) scale(${sx},${sy}) translateY(-42px)`});await p.screenshot({path:S+'/card.jpg',type:'jpeg',quality:93});await b.close()})()

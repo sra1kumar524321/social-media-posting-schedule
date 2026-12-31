@@ -1,0 +1,6 @@
+A Chinese company has just shown a gaming graphics card with 96GB of memory, three times as much as Nvidia’s RTX 5090. It’s called the MTT S180, and Moore Threads revealed it in Beijing on 29 December. That much memory helps most when you run big AI models on your own computer, and it doesn’t mean games will run three times faster. The company hasn’t given a price, a release date or any game speed tests yet, so nobody outside knows how it really compares. Still, it’s a bold move against Nvidia. Would you try a Chinese graphics card if the price was right?
+
+#PCGaming #Nvidia #RTX5090 #GPU #TechNews
+
+Sources: Wccftech, Outlook Respawn, Tech Insider
+Photo: Jonathan Cutrer, CC0 (shows an Nvidia RTX 3070 Ti)

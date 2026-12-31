@@ -1,4 +1,4 @@
 *-cut.png
-posts/2026-12-30-evening-video/*.mp4
+posts/**/*.mp4
 frames/
 *.wav

@@ -1,0 +1,46 @@
+{
+ "slow": [],
+ "end": 20.4,
+ "lines": [
+  [
+   0.08,
+   1.68,
+   "Nvidia has a new rival."
+  ],
+  [
+   2.0,
+   3.98,
+   "China's MTT S180."
+  ],
+  [
+   4.2,
+   6.35,
+   "It packs 96 gigabytes of memory."
+  ],
+  [
+   6.5,
+   8.87,
+   "That's three times the RTX 5090."
+  ],
+  [
+   9.1,
+   11.23,
+   "Enough to run big AI models at home."
+  ],
+  [
+   11.45,
+   13.22,
+   "But for gaming? Not so fast."
+  ],
+  [
+   13.45,
+   17.27,
+   "In one unconfirmed test, the 5090 scored four times higher."
+  ],
+  [
+   17.55,
+   19.62,
+   "No price yet. So, would you buy one?"
+  ]
+ ]
+}

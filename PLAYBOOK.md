@@ -4,12 +4,14 @@
 
 | When | What | Where |
 |---|---|---|
-| Every day, about 9:30 AM, 1:30 PM and 7:30 PM | One news story as a photo post | Facebook, Instagram, X |
-| Wednesday 7:30 PM, extra | Short video: AI explainer | Reel on Facebook and Instagram, video on X |
-| Friday 7:30 PM, extra | Short video: biggest story of the week | Same |
-| Sunday 7:30 PM, extra | Short video: Top 5 news of the week | Same |
+| Every day, about 9:30 AM, 1:30 PM and 7:30 PM | One news story as a motion graphics video with voice-over and calm music, 15-25 seconds, upright | Reel on Facebook and Instagram, video on X |
+| Wednesday 7:30 PM | That video is the AI explainer | Same |
+| Friday 7:30 PM | That video is the biggest story of the week | Same |
+| Sunday 7:30 PM | That video is the Top 5 news of the week | Same |
 
-The videos are extra. The evening photo post still goes out on those days. No other reels.
+The video replaces the photo post (owner's request, 31 December 2026). One post per platform each time, never both.
+
+Always make the photo card first and queue it in Buffer as the backup, then make the video. When the video is ready, create the three video posts, check they are queued, and only then delete the three photo posts. If the video is not ready 20 minutes before the posting time, let the photo posts go out.
 
 ### Video look (owner's request, 30 December 2026)
 
@@ -21,7 +23,9 @@ Every video is a motion graphics piece built from the story itself: "motion grap
 - Scenes flow into each other with smooth, eased movement. Use realistic light, shadow and depth.
 - Only show facts from the checked sources. Never draw a made-up number, chart or screen.
 - Text must be readable with the sound off. Captions stay normal sentences without section labels.
-- How to make one: copy `posts/2026-12-30-evening-video/scene.html` into the new folder and write new scenes in it (real 3D objects, light and shadow with three.js). Test with `node tools/motion.js <folder> --frames 0,2,4`, look at them with `tools/sheet.py`, then run `node tools/motion.js <folder> --fps 60` for `reel.mp4` and `cover.jpg` (about 4 minutes). Videos are not saved in this repository, so run it again if the file is missing.
+- Photorealistic and premium (owner's request, 31 December 2026): real photos where a free one exists, brushed metal, glass and glossy floors lit by the photographed studio light `studio.hdr` (Poly Haven, CC0), dark rich backgrounds, a little film grain. Say on screen when something is a 3D illustration.
+- Very smooth: one camera that never stops, and one scene turning into the next. No hard cuts, wipes or flashes. Still quick: a new idea every 2-3 seconds, with words appearing as the voice says them.
+- How to make one: copy `scene.html` and `studio.hdr` from `posts/2026-12-31-evening-video/` into the new folder and write new scenes in it (real 3D objects, light and shadow with three.js). Test with `node tools/motion.js <folder> --frames 0,2,4`, look at them with `tools/sheet.py`, then run `node tools/motion.js <folder> --fps 60` for `reel.mp4` and `cover.jpg` (about 5 minutes). Videos are not saved in this repository, so run it again if the file is missing.
 - Every video has a voice-over that says what is on the screen at that moment (owner's request, 30 December). Write the lines in `voice.json`, run `tools/voice.sh <folder>` before `motion.js` (it slows scenes to fit the voice), then `tools/mix.sh <folder>` for `reel-voice.mp4`. Use that file on all three platforms, with the music credit, and say in the caption that the voice is AI-generated. Never copy a real person's voice.
 - Background music under the voice is smooth, calm and low, so it never disturbs the voice (owner's request, 30 December). `tools/mix.sh` does this by default.
 - Free tools only. Check frames from every scene and every change between scenes, then show the owner the video before it posts.

@@ -4,16 +4,16 @@
   {
    "at": 0.08,
    "until": 4.41,
-   "speed": 1.15,
+   "speed": 1.18,
    "text": "The man behind Fortnite just gave every game studio a warning about AI.",
-   "say": "The man behind Fortnite just gave every game studio a warning about A I."
+   "say": "The man behind Fortnite just gave every game studio a warning about AI."
   },
   {
    "at": 4.41,
    "until": 9.49,
-   "speed": 1.15,
+   "speed": 1.18,
    "text": "Tim Sweeney says AI is now \u201ca viable substitute for traditional game development.\u201d",
-   "say": "Tim Sweeney says A I is now, a viable substitute for traditional game development."
+   "say": "Tim Sweeney says AI is now, a viable substitute for traditional game development."
   },
   {
    "at": 9.49,
@@ -34,28 +34,28 @@
    "until": 22.97,
    "speed": 1.15,
    "text": "His own company, he says, is \u201call in on AI.\u201d That post got millions of views, and a wave of anger.",
-   "say": "His own company, he says, is all in on A I. That post got millions of views, and a wave of anger."
+   "say": "His own company, he says, is all in on AI. That post got millions of views, and a wave of anger."
   },
   {
    "at": 22.97,
    "until": 27.94,
    "speed": 1.15,
    "text": "One game marketing agency hit back, saying AI would \u201ckill the entire industry.\u201d",
-   "say": "One game marketing agency hit back, saying A I would kill the entire industry."
+   "say": "One game marketing agency hit back, saying AI would kill the entire industry."
   },
   {
    "at": 27.94,
    "until": 31.2,
-   "speed": 1.15,
+   "speed": 1.21,
    "text": "Sweeney's answer? Great games will always beat AI slop.",
-   "say": "Sweeney's answer? Great games will always beat A I slop."
+   "say": "Sweeney's answer? Great games will always beat AI slop."
   },
   {
    "at": 31.2,
    "until": 35.32,
    "speed": 1.15,
    "text": "So, would you play a game made with AI?",
-   "say": "So, would you play a game made with A I?"
+   "say": "So, would you play a game made with AI?"
   }
  ]
 }

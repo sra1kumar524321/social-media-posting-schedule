@@ -3,7 +3,8 @@
 import sys, json, re, numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 d, out = sys.argv[1:3]; keep = '--keep' in sys.argv  # --keep: new voice for a video that is already rendered
-v = json.load(open(out + '/voice.json')); k = Kokoro(d + '/kokoro-v1.0.onnx', d + '/voices-v1.0.bin'); SR = 24000
+v = json.load(open(out + '/voice.json')); [l.update(say=re.sub(r'\bA\.? ?I\b', 'AI', l.get('say', l['text'])).replace('Open AI', 'OpenAI')) for l in v['lines']];  # 'A I' would be read as 'uh I'
+k = Kokoro(d + '/kokoro-v1.0.onnx', d + '/voices-v1.0.bin'); SR = 24000
 def clean(a, phone):
     F = np.fft.rfft(a); f = np.fft.rfftfreq(len(a), 1 / SR)
     F *= (f > 300) & (f < 4200) if phone else 1 / (1 + (75 / np.maximum(f, 1)) ** 4)

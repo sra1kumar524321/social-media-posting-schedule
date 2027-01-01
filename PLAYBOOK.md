@@ -4,19 +4,19 @@
 
 | When | What | Where |
 |---|---|---|
-| Every day, about 9:30 AM, 1:30 PM and 7:30 PM | One news story as a motion graphics video with voice-over and its own music, 30-45 seconds, upright | Reel on Facebook and Instagram, Short on YouTube |
+| Every day, about 9:30 AM, 1:30 PM and 7:30 PM | One news story as a motion graphics video with voice-over and its own music, 30-45 seconds, upright | Reel on Facebook and Instagram, video on X |
 | Wednesday 7:30 PM | That video is the AI explainer | Same |
 | Friday 7:30 PM | That video is the biggest story of the week | Same |
 | Sunday 7:30 PM | That video is the Top 5 news of the week | Same |
 
 The video replaces the photo post (owner's request, 31 December 2026). One post per platform each time, never both.
 
-Always make the photo card first and queue it in Buffer as the backup on Facebook and Instagram, then make the video. When the video is ready, create the three video posts, check they are queued, and only then delete the photo posts. If the video is not ready 20 minutes before the posting time, let the photo posts go out.
+Always make the photo card first and queue it in Buffer as the backup, then make the video. When the video is ready, create the three video posts, check they are queued, and only then delete the photo posts. If the video is not ready 20 minutes before the posting time, let the photo posts go out.
 
 ### New rules from the owner (1 January 2027)
 
-- YouTube replaces X, at the same times. YouTube posts need a title (up to 100 characters) and `categoryId` 20 (gaming) or 28 (tech and AI). YouTube takes video only, so the photo backup covers Facebook and Instagram.
-- Buffer's free plan refuses automatic YouTube posts (checked 1 January 2027): it only allows a phone reminder (`schedulingType` notification), which the owner must choose. Facebook and Instagram post by themselves.
+- Channels are Facebook, Instagram and X. YouTube was tried the same day, but Buffer's free plan refuses automatic YouTube posts, so the owner went back to X ("Just continue with X"). X has a new channel id: 6b372d2eff36e1dda269265c. X captions: under 280 characters, no links.
+- The voice must always say "AI" as the two letters. Write "AI" and "OpenAI" in `voice.json`, never "A I", which is read as "uh I". `tools/voice.py` corrects this and prints the sounds: look for `eɪˈaɪ`.
 - Stories must be viral: a famous person, game or company, and something people argue about or send to friends. The owner turned down a game mod story and a memory price story.
 - Graphics must not look generic. Show real, freely licensed photos or footage of the actual people and products, with the evidence on screen: exact quotes, who said them, where and when.
 - 30-45 seconds long.
@@ -38,7 +38,7 @@ Every video is a motion graphics piece built from the story itself: "motion grap
 - Photorealistic and premium (owner's request, 31 December 2026): real photos where a free one exists, brushed metal, glass and glossy floors lit by the photographed studio light `studio.hdr` (Poly Haven, CC0), dark rich backgrounds, a little film grain. Say on screen when something is a 3D illustration.
 - Very smooth: one camera that never stops, and one scene turning into the next. No hard cuts, wipes or flashes. Still quick: a new idea every 2-3 seconds, with words appearing as the voice says them.
 - How to make one: copy `scene.html` and `studio.hdr` from `posts/2026-12-31-evening-video/` into the new folder and write new scenes in it (real 3D objects, light and shadow with three.js). Test with `node tools/motion.js <folder> --frames 0,2,4`, look at them with `tools/sheet.py`, then run `node tools/motion.js <folder> --fps 60` for `reel.mp4` and `cover.jpg` (about 5 minutes). Videos are not saved in this repository, so run it again if the file is missing.
-- Every video has a voice-over that says what is on the screen at that moment (owner's request, 30 December). Write the lines in `voice.json`, run `tools/voice.sh <folder>` before `motion.js` (it slows scenes to fit the voice), then `tools/mix.sh <folder>` for `reel-voice.mp4`. Use that file on Facebook, Instagram and YouTube, with the music credit, and say in the caption that the voice is AI-generated. Never copy a real person's voice.
+- Every video has a voice-over that says what is on the screen at that moment (owner's request, 30 December). Write the lines in `voice.json`, run `tools/voice.sh <folder>` before `motion.js` (it slows scenes to fit the voice), then `tools/mix.sh <folder>` for `reel-voice.mp4`. Use that file on all three platforms, with the music credit, and say in the caption that the voice is AI-generated. Never copy a real person's voice.
 - Background music under the voice is smooth, calm and low, so it never disturbs the voice (owner's request, 30 December). `tools/mix.sh` does this by default.
 - Free tools only. Check frames from every scene and every change between scenes, then show the owner the video before it posts.
 
@@ -115,7 +115,7 @@ Every week, compare results by style and tell the owner which looks bring the mo
 
 1. Make `posts/<date>-<morning|afternoon|evening>/` with `photo.jpg` and `post.json` (copy the one in `posts/2026-12-28-night/`). Put highlighted headline words between stars. For a video with several slides, use `"slides": [...]`, each with tag, headline, photo, credit, text and optional text2 and seconds.
 2. Run `node tools/render.js <folder>`, adding `--video` for the video days. It shrinks text to fit and stops with an error if anything would overlap. Look at the result.
-3. Files: `card.jpg` for photo posts, `reel.mp4` (silent) for Instagram with a song from Instagram's library, `reel-music.mp4` for Facebook and YouTube. Credit the music with the line in `tools/music/CREDITS.md`.
+3. Files: `card.jpg` for photo posts, `reel.mp4` (silent) for Instagram with a song from Instagram's library, `reel-music.mp4` for Facebook and X. Credit the music with the line in `tools/music/CREDITS.md`.
 4. Upload to Buffer, show the preview, then schedule the posts in Buffer for the posting time, at least 1 hour after the preview. Buffer then sends them even if Claude is not running.
    The owner reviews each post (asked on 28 December 2026: "Next time onwards I'll review. Just before posting, just let me know."). As well as the preview, send a push notification 15 minutes before posting with the full caption, the image and the exact time, and ask them to reply Publish, Stop or with a change. If they do not reply, the post still goes out on time (confirmed by the owner on 28 December 2026).
    Once each post is live, about 5 minutes after its time, send a push notification saying which platforms it is live on (or what failed), with the links in chat (asked by the owner on 31 December 2026).

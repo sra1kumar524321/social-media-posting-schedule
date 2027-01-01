@@ -16,7 +16,7 @@ Always make the photo card first and queue it in Buffer as the backup on Faceboo
 ### New rules from the owner (1 January 2027)
 
 - YouTube replaces X, at the same times. YouTube posts need a title (up to 100 characters) and `categoryId` 20 (gaming) or 28 (tech and AI). YouTube takes video only, so the photo backup covers Facebook and Instagram.
-- Buffer's free plan may allow only one or two YouTube posts in 24 hours (its help pages disagree). If YouTube is refused, post the other two and tell the owner.
+- Buffer's free plan refuses automatic YouTube posts (checked 1 January 2027): it only allows a phone reminder (`schedulingType` notification), which the owner must choose. Facebook and Instagram post by themselves.
 - Stories must be viral: a famous person, game or company, and something people argue about or send to friends. The owner turned down a game mod story and a memory price story.
 - Graphics must not look generic. Show real, freely licensed photos or footage of the actual people and products, with the evidence on screen: exact quotes, who said them, where and when.
 - 30-45 seconds long.

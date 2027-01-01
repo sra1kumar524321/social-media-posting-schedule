@@ -1,0 +1,42 @@
+{
+ "end": 19.2,
+ "lines": [
+  {
+   "at": 0.08,
+   "until": 3.09,
+   "speed": 1.15,
+   "text": "This is Starfield, without a single loading screen."
+  },
+  {
+   "at": 3.09,
+   "until": 6.93,
+   "speed": 1.15,
+   "text": "A new mod lets you fly from deep space, straight down to the planet."
+  },
+  {
+   "at": 6.93,
+   "until": 10.3,
+   "speed": 1.15,
+   "text": "Let the autopilot land, or take the controls yourself."
+  },
+  {
+   "at": 10.3,
+   "until": 13.69,
+   "speed": 1.15,
+   "text": "You can even jump out in mid-air, and your ship comes back for you."
+  },
+  {
+   "at": 13.69,
+   "until": 16.31,
+   "speed": 1.15,
+   "text": "It\u2019s not out yet, and there\u2019s no release date.",
+   "say": "It's not out yet, and there's no release date."
+  },
+  {
+   "at": 16.31,
+   "until": 19.2,
+   "speed": 1.15,
+   "text": "So, would this bring you back?"
+  }
+ ]
+}

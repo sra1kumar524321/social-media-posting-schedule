@@ -1,0 +1,36 @@
+{
+ "slow": [],
+ "end": 19.05,
+ "lines": [
+  [
+   0.08,
+   2.28,
+   "Finally, memory chips are getting cheaper."
+  ],
+  [
+   2.6,
+   7.02,
+   "In one month, a DDR5 chip fell from $51 to $46."
+  ],
+  [
+   7.34,
+   10.99,
+   "SSD chips fell even more, down 21% in two months."
+  ],
+  [
+   11.31,
+   13.23,
+   "But RAM in the shops hasn\u2019t dropped yet."
+  ],
+  [
+   13.55,
+   15.62,
+   "Cheaper chips take time to reach the shelves."
+  ],
+  [
+   15.94,
+   17.48,
+   "So, would you buy now, or wait?"
+  ]
+ ]
+}

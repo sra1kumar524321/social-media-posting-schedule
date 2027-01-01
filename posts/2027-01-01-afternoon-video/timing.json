@@ -1,0 +1,36 @@
+{
+ "slow": [],
+ "end": 19.2,
+ "lines": [
+  [
+   0.08,
+   2.77,
+   "This is Starfield, without a single loading screen."
+  ],
+  [
+   3.09,
+   6.61,
+   "A new mod lets you fly from deep space, straight down to the planet."
+  ],
+  [
+   6.93,
+   9.98,
+   "Let the autopilot land, or take the controls yourself."
+  ],
+  [
+   10.3,
+   13.37,
+   "You can even jump out in mid-air, and your ship comes back for you."
+  ],
+  [
+   13.69,
+   15.99,
+   "It\u2019s not out yet, and there\u2019s no release date."
+  ],
+  [
+   16.31,
+   17.63,
+   "So, would this bring you back?"
+  ]
+ ]
+}

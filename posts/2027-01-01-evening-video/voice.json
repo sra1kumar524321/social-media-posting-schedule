@@ -1,0 +1,44 @@
+{
+ "end": 19.05,
+ "lines": [
+  {
+   "at": 0.08,
+   "until": 2.6,
+   "speed": 1.15,
+   "text": "Finally, memory chips are getting cheaper."
+  },
+  {
+   "at": 2.6,
+   "until": 7.34,
+   "speed": 1.15,
+   "text": "In one month, a DDR5 chip fell from $51 to $46.",
+   "say": "In one month, a D D R five chip fell from fifty-one dollars to forty-six."
+  },
+  {
+   "at": 7.34,
+   "until": 11.31,
+   "speed": 1.15,
+   "text": "SSD chips fell even more, down 21% in two months.",
+   "say": "S S D chips fell even more, down twenty-one percent in two months."
+  },
+  {
+   "at": 11.31,
+   "until": 13.55,
+   "speed": 1.15,
+   "text": "But RAM in the shops hasn\u2019t dropped yet.",
+   "say": "But ram in the shops hasn't dropped yet."
+  },
+  {
+   "at": 13.55,
+   "until": 15.94,
+   "speed": 1.15,
+   "text": "Cheaper chips take time to reach the shelves."
+  },
+  {
+   "at": 15.94,
+   "until": 19.05,
+   "speed": 1.15,
+   "text": "So, would you buy now, or wait?"
+  }
+ ]
+}

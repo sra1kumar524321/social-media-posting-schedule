@@ -32,7 +32,8 @@ const server = http.createServer((q, r) => {
     for (const t of list) fs.writeFileSync(path.join(dir, 'frames', t.toFixed(2).padStart(5, '0') + '.jpg'), await shot(p, t));
     console.log(`${list.length} stills, ${((Date.now() - t0) / list.length / 1000).toFixed(2)} s each`); await b.close(); return server.close();
   }
-  const c = await open('?cover'); fs.writeFileSync(path.join(dir, 'cover.jpg'), await shot(c.p, 0)); const D = await c.p.evaluate(() => window.DURATION); await c.b.close();
+  const c = await open('?cover'); if (process.argv.includes('--cover')) { fs.writeFileSync(path.join(dir, 'cover.jpg'), await shot(c.p, 0)); await c.b.close(); return server.close(); }
+  fs.writeFileSync(path.join(dir, 'cover.jpg'), await shot(c.p, 0)); const D = await c.p.evaluate(() => window.DURATION); await c.b.close();
   const N = Math.round(D * FPS), W = 4, parts = [];
   await Promise.all([...Array(W)].map(async (_, w) => {
     const from = Math.floor(N * w / W), to = Math.floor(N * (w + 1) / W), out = path.join(dir, `part${w}.mp4`); parts[w] = out;

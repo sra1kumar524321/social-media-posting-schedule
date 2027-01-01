@@ -1,0 +1,41 @@
+{
+ "slow": [],
+ "end": 20.66,
+ "lines": [
+  [
+   0.08,
+   3.3,
+   "Your old GTX 1650 could be hiding a secret."
+  ],
+  [
+   3.6,
+   5.71,
+   "Some of them have an RTX chip inside."
+  ],
+  [
+   6.01,
+   7.33,
+   "Most of it is switched off."
+  ],
+  [
+   7.63,
+   9.64,
+   "Now, a free tool can switch it all on."
+  ],
+  [
+   9.94,
+   14.29,
+   "In one test, Cyberpunk jumped from 45 to 86 frames per second."
+  ],
+  [
+   14.59,
+   17.79,
+   "But only some cards have this chip, and you try it at your own risk."
+  ],
+  [
+   18.09,
+   19.46,
+   "So, is yours one of them?"
+  ]
+ ]
+}

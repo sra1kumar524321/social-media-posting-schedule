@@ -1,0 +1,50 @@
+{
+ "end": 20.66,
+ "lines": [
+  {
+   "at": 0.08,
+   "until": 3.6,
+   "speed": 1.17,
+   "text": "Your old GTX 1650 could be hiding a secret.",
+   "say": "Your old G T X sixteen-fifty could be hiding a secret."
+  },
+  {
+   "at": 3.6,
+   "until": 6.01,
+   "speed": 1.17,
+   "text": "Some of them have an RTX chip inside.",
+   "say": "Some of them have an R T X chip inside."
+  },
+  {
+   "at": 6.01,
+   "until": 7.63,
+   "speed": 1.17,
+   "text": "Most of it is switched off."
+  },
+  {
+   "at": 7.63,
+   "until": 9.94,
+   "speed": 1.17,
+   "text": "Now, a free tool can switch it all on."
+  },
+  {
+   "at": 9.94,
+   "until": 14.59,
+   "speed": 1.17,
+   "text": "In one test, Cyberpunk jumped from 45 to 86 frames per second.",
+   "say": "In one test, Cyberpunk jumped from forty-five to eighty-six frames per second."
+  },
+  {
+   "at": 14.59,
+   "until": 18.09,
+   "speed": 1.17,
+   "text": "But only some cards have this chip, and you try it at your own risk."
+  },
+  {
+   "at": 18.09,
+   "until": 20.66,
+   "speed": 1.17,
+   "text": "So, is yours one of them?"
+  }
+ ]
+}

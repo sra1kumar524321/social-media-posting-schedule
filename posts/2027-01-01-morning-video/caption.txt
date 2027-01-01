@@ -1,0 +1,7 @@
+Your old GTX 1650 could be hiding a secret. Some versions of this budget card were built with the same chip family as the RTX 2070, with most of it switched off at the factory. Now a free tool made by PC fans can switch it back on. One owner went from 14 working units to all 36, and in their test Cyberpunk 2077 jumped from about 45 to 86 frames per second with DLSS. There’s a catch, though. Only cards with the TU106 chip have these RTX parts, some of those chips are partly faulty, and the card keeps its 4GB of memory, so it won’t become a real RTX 2070. It isn’t an official Nvidia tool, so anyone trying it does so at their own risk. Do you still use a GTX 1650?
+
+#PCGaming #GTX1650 #Nvidia #Cyberpunk2077 #TechNews
+
+The card and chip in this video are our own 3D illustrations. The voice is AI-generated.
+Sources: Wccftech, TechPowerUp, HotHardware, NV UEFI Unlocker project page
+Music: "Screen Saver" by Kevin MacLeod, CC0

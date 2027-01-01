@@ -1,1 +1,1 @@
-waiting
+stopped: owner did not like it

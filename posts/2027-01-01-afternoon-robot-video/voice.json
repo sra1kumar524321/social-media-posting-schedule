@@ -1,0 +1,63 @@
+{
+ "end": 37.4,
+ "lines": [
+  {
+   "at": 0.08,
+   "until": 4.54,
+   "speed": 1.15,
+   "text": "Sam Altman wants to show you OpenAI's robot this year. But there's a twist.",
+   "say": "Sam Altman wants to show you Open A I's robot this year. But there's a twist."
+  },
+  {
+   "at": 4.54,
+   "until": 8.55,
+   "speed": 1.15,
+   "text": "Yes, the company behind ChatGPT is building a humanoid.",
+   "say": "Yes, the company behind Chat G P T is building a humanoid."
+  },
+  {
+   "at": 8.55,
+   "until": 12.43,
+   "speed": 1.15,
+   "text": "In September, Altman said, \u201cWe will definitely do a humanoid.\u201d"
+  },
+  {
+   "at": 12.43,
+   "until": 16.52,
+   "speed": 1.15,
+   "text": "And he told Fortune, \u201cI think we'll have a cool demo in 2027.\u201d",
+   "say": "And he told Fortune, I think we'll have a cool demo in twenty twenty-seven."
+  },
+  {
+   "at": 16.52,
+   "until": 21.68,
+   "speed": 1.15,
+   "text": "That's a direct challenge to Elon Musk, whose Tesla robots have already been out meeting people."
+  },
+  {
+   "at": 21.68,
+   "until": 25.86,
+   "speed": 1.15,
+   "text": "Here's the twist. In November, OpenAI broke up its robot team.",
+   "say": "Here's the twist. In November, Open A I broke up its robot team."
+  },
+  {
+   "at": 25.86,
+   "until": 30.62,
+   "speed": 1.15,
+   "text": "It says robots are still a big part of the plan, and the staff moved to other teams."
+  },
+  {
+   "at": 30.62,
+   "until": 33.84,
+   "speed": 1.15,
+   "text": "Altman even says everyone should have a personal robot."
+  },
+  {
+   "at": 33.84,
+   "until": 37.4,
+   "speed": 1.15,
+   "text": "So, would you let one into your home?"
+  }
+ ]
+}

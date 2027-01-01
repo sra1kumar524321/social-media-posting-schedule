@@ -7,7 +7,7 @@ const dir = path.resolve(process.argv[2]), root = path.resolve(__dirname, '..');
 const arg = (n, d) => { const i = process.argv.indexOf('--' + n); return i < 0 ? d : process.argv[i + 1]; };
 const FPS = +arg('fps', 30), stills = arg('frames', ''), js = path.join(os.homedir(), '.cache/arcbyte/js');
 if (!fs.existsSync(js + '/node_modules/three')) { fs.mkdirSync(js, { recursive: true }); execFileSync('npm', ['i', '--silent', '--prefix', js, 'three@0.170.0']); }
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.woff2': 'font/woff2', '.jpg': 'image/jpeg', '.png': 'image/png' };
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.jpg': 'image/jpeg', '.png': 'image/png' };
 // Serves only this repository and three.js, only to this machine.
 const server = http.createServer((q, r) => {
   const u = decodeURIComponent(q.url.split('?')[0]), base = u.startsWith('/three/') ? js + '/node_modules/three' : root;

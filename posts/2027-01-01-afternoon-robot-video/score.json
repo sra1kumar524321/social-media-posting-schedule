@@ -1,0 +1,10 @@
+{"bpm":120,"length":37.4,"seed":7,"sections":[
+{"at":0,"chord":[50,57,62,65],"energy":0.5,"mood":"drive","hit":0.8},
+{"at":4.5,"chord":[46,53,58,62],"energy":0.45,"mood":"dark","hit":0.7},
+{"at":8.5,"chord":[50,57,62,65],"energy":0.65,"mood":"drive","hit":0.5},
+{"at":12.5,"chord":[53,57,60,65],"energy":0.75,"mood":"drive","hit":0.5},
+{"at":16.5,"chord":[48,55,60,64],"energy":0.95,"mood":"drive","hit":0.8},
+{"at":21.5,"chord":[49,55,58,64],"energy":0.35,"mood":"tense","hit":1},
+{"at":25.5,"chord":[46,53,58,62],"energy":0.55,"mood":"drive","hit":0.4},
+{"at":30.5,"chord":[53,60,65,69],"energy":0.7,"mood":"warm","hit":0.6},
+{"at":33.5,"chord":[50,57,62,66],"energy":0.6,"mood":"warm","hit":0.8}]}

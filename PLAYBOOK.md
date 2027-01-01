@@ -22,6 +22,9 @@ Always make the photo card first and queue it in Buffer as the backup on Faceboo
 - 30-45 seconds long.
 - A different track for every video, chosen to match the story, with scene changes on the beat. This replaces the single default track.
 
+- How to make one in this style: copy `kit.js`, `kit.css`, `scene.html` and `score.json` from `posts/2027-01-01-afternoon-robot-video/`. Each scene has `data-a` and `data-b` (start and end), words have the second they appear, photos have a start and end position. Set scene changes on whole beats, and give `score.json` the same times. `tools/score.py <folder>` then composes an original track, `music.wav`, with its drops on the scene changes. Mix with `MUSIC_LEVEL=-22 FADE_IN=0.03 MUSIC_RANGE=9 tools/mix.sh <folder> <folder>/music.wav 0`. Change the tempo, chords and seed each time.
+- Wikimedia refuses many full-size downloads. Ask for the standard 1920px or 1280px copy on upload.wikimedia.org (`/thumb/.../1920px-name.jpg`), one every 20 seconds or more.
+
 ### Video look (owner's request, 30 December 2026)
 
 Every video is a motion graphics piece built from the story itself: "motion graphics animation, realistic, smooth, modern, premium". Not a cartoon, and not a still card with moving text.

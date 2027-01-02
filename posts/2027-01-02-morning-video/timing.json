@@ -1,0 +1,46 @@
+{
+ "slow": [],
+ "end": 36,
+ "lines": [
+  [
+   0.08,
+   4.67,
+   "Five of the most powerful people in AI are heading to Congress. All on the same day."
+  ],
+  [
+   5.0,
+   9.95,
+   "Elon Musk. Sam Altman. Mark Zuckerberg. Sundar Pichai. And Dario Amodei."
+  ],
+  [
+   10.4,
+   14.13,
+   "On February 9, they'll face questions about the AI they're building."
+  ],
+  [
+   14.6,
+   18.99,
+   "Frank Pallone, who announced the hearing, says Americans want \u201crules of the road for AI.\u201d"
+  ],
+  [
+   19.35,
+   22.04,
+   "And he's promising \u201cstrong, enforceable guardrails.\u201d"
+  ],
+  [
+   22.4,
+   25.66,
+   "Nobody forced them. The committee says all five agreed to come."
+  ],
+  [
+   26.0,
+   31.67,
+   "Last year, two lawmakers even proposed an AI kill switch, to shut down the most dangerous systems."
+  ],
+  [
+   32.0,
+   33.69,
+   "So, should AI have a kill switch?"
+  ]
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "end": 36,
+ "lines": [
+  {
+   "at": 0.08,
+   "until": 4.95,
+   "speed": 1.15,
+   "text": "Five of the most powerful people in AI are heading to Congress. All on the same day.",
+   "say": "Five of the most powerful people in AI are heading to Congress. All on the same day."
+  },
+  {
+   "at": 5.0,
+   "until": 10.35,
+   "speed": 1.12,
+   "text": "Elon Musk. Sam Altman. Mark Zuckerberg. Sundar Pichai. And Dario Amodei.",
+   "say": "Elon Musk. Sam Altman. Mark Zuckerberg. Sundar Pichai. And Dario Ahmoday."
+  },
+  {
+   "at": 10.4,
+   "until": 14.5,
+   "speed": 1.12,
+   "text": "On February 9, they'll face questions about the AI they're building.",
+   "say": "On February ninth, they'll face questions about the AI they're building."
+  },
+  {
+   "at": 14.6,
+   "until": 19.3,
+   "speed": 1.21,
+   "text": "Frank Pallone, who announced the hearing, says Americans want \u201crules of the road for AI.\u201d",
+   "say": "Frank Puh-lone, who announced the hearing, says Americans want rules of the road for AI."
+  },
+  {
+   "at": 19.35,
+   "until": 22.3,
+   "speed": 1.15,
+   "text": "And he's promising \u201cstrong, enforceable guardrails.\u201d",
+   "say": "And he's promising strong, enforceable guardrails."
+  },
+  {
+   "at": 22.4,
+   "until": 25.9,
+   "speed": 1.15,
+   "text": "Nobody forced them. The committee says all five agreed to come.",
+   "say": "Nobody forced them. The committee says all five agreed to come."
+  },
+  {
+   "at": 26.0,
+   "until": 31.95,
+   "speed": 1.12,
+   "text": "Last year, two lawmakers even proposed an AI kill switch, to shut down the most dangerous systems.",
+   "say": "Last year, two lawmakers even proposed an AI kill switch, to shut down the most dangerous systems."
+  },
+  {
+   "at": 32.0,
+   "until": 36,
+   "speed": 1.12,
+   "text": "So, should AI have a kill switch?",
+   "say": "So, should AI have a kill switch?"
+  }
+ ]
+}

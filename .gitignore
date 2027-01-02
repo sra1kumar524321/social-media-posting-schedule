@@ -2,3 +2,5 @@
 posts/**/*.mp4
 frames/
 *.wav
+posts/*/coin/frames/
+posts/*/hood/frames/

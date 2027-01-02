@@ -1,0 +1,91 @@
+{
+ "bpm": 120,
+ "length": 36.5,
+ "seed": 71,
+ "sections": [
+  {
+   "at": 0,
+   "chord": [
+    45,
+    52,
+    57,
+    60
+   ],
+   "energy": 0.95,
+   "mood": "drive",
+   "hit": 1
+  },
+  {
+   "at": 5,
+   "chord": [
+    41,
+    53,
+    57,
+    60
+   ],
+   "energy": 0.85,
+   "mood": "drive",
+   "hit": 0.8
+  },
+  {
+   "at": 10,
+   "chord": [
+    48,
+    55,
+    60,
+    64
+   ],
+   "energy": 0.65,
+   "mood": "drive",
+   "hit": 0.7
+  },
+  {
+   "at": 16,
+   "chord": [
+    43,
+    55,
+    59,
+    62
+   ],
+   "energy": 0.8,
+   "mood": "drive",
+   "hit": 0.6
+  },
+  {
+   "at": 21,
+   "chord": [
+    45,
+    52,
+    57,
+    64
+   ],
+   "energy": 0.95,
+   "mood": "drive",
+   "hit": 0.9
+  },
+  {
+   "at": 25,
+   "chord": [
+    38,
+    50,
+    57,
+    60
+   ],
+   "energy": 0.5,
+   "mood": "tense",
+   "hit": 1
+  },
+  {
+   "at": 30.5,
+   "chord": [
+    41,
+    53,
+    57,
+    60
+   ],
+   "energy": 0.9,
+   "mood": "drive",
+   "hit": 1
+  }
+ ]
+}

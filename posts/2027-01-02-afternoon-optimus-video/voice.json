@@ -1,0 +1,54 @@
+{
+ "end": 36.4,
+ "lines": [
+  {
+   "at": 0.08,
+   "until": 5.04,
+   "speed": 1.13,
+   "text": "Two Tesla robots just played football. And some people swear they're humans in suits.",
+   "say": "Two Tesla robots just played football. And some people swear they're humans in suits."
+  },
+  {
+   "at": 5.09,
+   "until": 10.43,
+   "speed": 1.13,
+   "text": "This is Optimus Gen 3, playing one-on-one outside Tesla's engineering headquarters.",
+   "say": "This is Optimus Gen three, playing one on one outside Tesla's engineering headquarters."
+  },
+  {
+   "at": 10.48,
+   "until": 16.36,
+   "speed": 1.13,
+   "text": "Tesla says nobody is controlling them. No remote. Just their own cameras, and the AI inside.",
+   "say": "Tesla says nobody is controlling them. No remote. Just their own cameras, and the AI inside."
+  },
+  {
+   "at": 16.41,
+   "until": 21.01,
+   "speed": 1.13,
+   "text": "Tesla's AI chief says they can play for an hour or more “without breaking a sweat.”",
+   "say": "Tesla's AI chief says they can play for an hour or more, without breaking a sweat."
+  },
+  {
+   "at": 21.06,
+   "until": 25.23,
+   "speed": 1.13,
+   "text": "And Elon Musk says they could reach elite FIFA level within about a year.",
+   "say": "And Elon Musk says they could reach elite Feefa level within about a year."
+  },
+  {
+   "at": 25.28,
+   "until": 30.81,
+   "speed": 1.13,
+   "text": "But nobody outside Tesla has confirmed this. And Tesla hasn't said how many tries it took.",
+   "say": "But nobody outside Tesla has confirmed this. And Tesla hasn't said how many tries it took."
+  },
+  {
+   "at": 30.86,
+   "until": 36.71,
+   "speed": 1.1,
+   "text": "So, what do you see? Robots, or humans in suits?",
+   "say": "So, what do you see? Robots, or humans in suits?"
+  }
+ ]
+}
